@@ -1,6 +1,5 @@
 ---
 title: "Yubikey"
-draft: true
 authors:
   - vignemail1
 date:

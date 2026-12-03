@@ -1,6 +1,5 @@
 ---
 title: "PQC"
-draft: true
 authors:
   - vignemail1
 date:
