@@ -1,0 +1,22 @@
+[tools]
+age = "latest"
+fnox = "latest"
+python = "3.15"
+uv = "latest"
+
+[settings]
+# Automatically create and source a uv-managed venv
+python.uv_venv_auto = "create|source"
+
+[env]
+# Point uv to the Python managed by mise
+UV_PYTHON = { value = "{{ tools.python.path }}", tools = true }
+# Create the venv using --seed so that pip is available inside it
+_.python.venv = { path = ".venv", create = true, uv_create_args = ["--seed"] }
+
+
+[tasks.live]
+run = "uv run zensical serve"
+
+[tasks.build]
+run = "uv run zensical build -c -s"

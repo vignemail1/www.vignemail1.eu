@@ -1,0 +1,40 @@
+:root>* {
+  --md-typeset-a-color: var(--md-default-fg-color--light);
+}
+.md-grid {
+  max-width: 100%;
+  margin-left: 2rem;
+  margin-right: 2rem;
+}
+@media screen and (min-width: 60em) {
+    .md-header__source {
+        width: auto;
+    }
+}
+
+header.md-header,.md-tabs,.md-search {
+    background-color: var(--md-primary-fg-color);
+    color: var(--md-primary-bg-color);
+}
+
+h2 {
+  border-bottom: 1px solid;
+}
+
+.location-map {
+  width: 100%;
+  margin-block: 1rem;
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+
+.location-map iframe {
+  display: block;
+  width: 100%;
+  height: clamp(280px, 50vw, 420px);
+  border: 0;
+}
+
+/*a.md-logo > img{
+  background-color: white;
+}*/
