@@ -7,6 +7,8 @@ date:
   updated: 2026-12-03
 tags:
   - crypto
+categories:
+  - crypto
 ---
 
 # PQC, ou comment l'IA a élargi le scope du vulnérable

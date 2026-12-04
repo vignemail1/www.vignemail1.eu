@@ -95,7 +95,7 @@ toggle.name = "Switch to system preference"
 # [[project.extra.social]]
 # icon = "fontawesome/brands/github"
 # link = "https://github.com/user/repo"
-# 
+#
 [[project.extra.social]]
 icon = "fontawesome/brands/twitch"
 link = "https://twitch.tv/vignemail1"
@@ -143,6 +143,8 @@ pymdownx.tilde = {}
 [project.plugins.glightbox]
 
 [project.plugins.blog]
+
+[project.plugins.tags]
 
 [project.plugins.awesome-nav]
 

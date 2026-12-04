@@ -7,6 +7,8 @@ date:
   updated: 2026-12-03
 tags:
   - crypto
+categories:
+  - crypto
 ---
 
 # YubiKey — modes, protocoles, emplacements et échanges d’authentification
